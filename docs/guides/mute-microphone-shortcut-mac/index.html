@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Mute Your Mic on a Mac With a Keyboard Shortcut</title>
+  <meta name="description" content="macOS has no built-in mic mute shortcut. Here are three ways to add one: a free Shortcuts trick, your call app&#x27;s own shortcut, and a system-wide mute key that works in every app." />
+  <link rel="canonical" href="https://kishorgaikwad2016.github.io/MicShield/guides/mute-microphone-shortcut-mac/" />
+  <link rel="icon" type="image/png" href="../../icon.png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://kishorgaikwad2016.github.io/MicShield/guides/mute-microphone-shortcut-mac/" />
+  <meta property="og:title" content="How to Mute Your Mic on a Mac With a Keyboard Shortcut" />
+  <meta property="og:description" content="macOS has no built-in mic mute shortcut. Here are three ways to add one: a free Shortcuts trick, your call app&#x27;s own shortcut, and a system-wide mute key that works in every app." />
+  <meta property="og:image" content="https://kishorgaikwad2016.github.io/MicShield/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "How to mute your microphone on a Mac with a keyboard shortcut", "description": "macOS has no built-in mic mute shortcut. Here are three ways to add one: a free Shortcuts trick, your call app's own shortcut, and a system-wide mute key that works in every app.", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "author": {"@type": "Person", "name": "Kishor Gaikwad"}, "publisher": {"@type": "Organization", "name": "MicShield"}, "image": "https://kishorgaikwad2016.github.io/MicShield/og-image.jpg", "mainEntityOfPage": "https://kishorgaikwad2016.github.io/MicShield/guides/mute-microphone-shortcut-mac/"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does the Mac's mute key mute the microphone?", "acceptedAnswer": {"@type": "Answer", "text": "No. The F10 mute key only mutes sound output (speakers and headphones). The microphone stays on."}}, {"@type": "Question", "name": "How do I mute my mic in every app at once on a Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Set the input volume to 0 with a Shortcuts automation, or use a utility such as MicShield that mutes the microphone device itself so every app hears silence."}}]}]</script>
+  <style>
+:root { --bg:#07080c; --card:#12141c; --border:rgba(255,255,255,0.1); --text:#f8fafc; --muted:#94a3b8; --red:#ef4444; --green:#22c55e; --link:#93c5fd; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.7; -webkit-font-smoothing:antialiased; }
+main { max-width:760px; margin:0 auto; padding:40px 16px 80px; }
+a { color:var(--link); }
+nav.crumbs { font-size:0.88rem; color:var(--muted); margin-bottom:28px; }
+nav.crumbs a { color:var(--muted); }
+h1 { font-size:clamp(1.8rem,4.5vw,2.5rem); line-height:1.2; letter-spacing:-0.02em; margin-bottom:14px; }
+p.lead { color:var(--muted); font-size:1.12rem; margin-bottom:28px; }
+h2 { font-size:1.35rem; margin:38px 0 12px; letter-spacing:-0.01em; }
+h3 { font-size:1.08rem; margin:22px 0 8px; }
+p, li { color:#dbe3ee; }
+p + p { margin-top:12px; }
+ol, ul { padding-left:22px; margin:10px 0; }
+li { margin:6px 0; }
+code, kbd { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:0.9em; background:rgba(255,255,255,0.08); border:1px solid var(--border); border-radius:6px; padding:1px 6px; overflow-wrap:anywhere; }
+pre { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px 14px; overflow-x:auto; margin:12px 0; }
+pre code { background:none; border:0; padding:0; }
+.note { background:var(--card); border:1px solid var(--border); border-left:3px solid var(--link); border-radius:10px; padding:14px 16px; margin:18px 0; }
+.table-wrap { overflow-x:auto; margin:14px 0; }
+table { width:100%; border-collapse:collapse; font-size:0.95rem; }
+th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--border); vertical-align:top; }
+th { color:var(--muted); font-weight:600; }
+.cta { margin:40px 0 0; background:linear-gradient(135deg,rgba(239,68,68,0.14),rgba(249,115,22,0.1)); border:1px solid rgba(239,68,68,0.35); border-radius:16px; padding:22px; }
+.cta h2 { margin-top:0; }
+.cta .btn { display:inline-block; margin-top:14px; background:var(--red); color:#fff; text-decoration:none; font-weight:700; padding:11px 18px; border-radius:10px; }
+.cta small { display:block; margin-top:10px; color:var(--muted); }
+.disclosure { font-size:0.85rem; color:var(--muted); margin-top:8px; }
+.related { margin-top:40px; }
+footer { max-width:760px; margin:0 auto; padding:24px 16px 48px; color:var(--muted); font-size:0.85rem; border-top:1px solid var(--border); }
+</style>
+</head>
+<body>
+<main>
+  <nav class="crumbs"><a href="../../">MicShield</a> › <a href="../">Guides</a></nav>
+  <article>
+    <h1>How to mute your microphone on a Mac with a keyboard shortcut</h1>
+    <p class="lead">macOS has a mute key for your speakers but not for your microphone. Here are three ways to get one, from free and built-in to one shortcut for every app.</p>
+    
+<h2>Why there's no mic mute key on a Mac</h2>
+<p>The <kbd>F10</kbd> mute key (the speaker with a slash) only mutes <em>sound output</em>. Your microphone stays on. Each call app has its own mute shortcut, but it only mutes that one app, and you have to remember a different shortcut in each.</p>
+
+<h2>Option 1: Build your own mute shortcut with the Shortcuts app (free)</h2>
+<p>macOS can set the microphone's input volume to zero, which effectively silences it for every app. You can put that on a keyboard shortcut:</p>
+<ol>
+  <li>Open the <strong>Shortcuts</strong> app and click <strong>+</strong> to create a new shortcut. Name it <em>Mute Mic</em>.</li>
+  <li>Add the <strong>Run AppleScript</strong> action and replace its contents with:
+<pre><code>set volume input volume 0</code></pre></li>
+  <li>Open the shortcut's details (the <strong>ⓘ</strong> button) and choose <strong>Add Keyboard Shortcut</strong>. Press the keys you want, for example <kbd>⌃⌥M</kbd>.</li>
+  <li>Make a second shortcut, <em>Unmute Mic</em>, with <code>set volume input volume 75</code> and its own key.</li>
+</ol>
+<div class="note"><strong>Limits:</strong> there's no on-screen sign that you're muted, it's two shortcuts instead of one toggle, some microphones ignore input volume, and any app that adjusts your mic level automatically (Zoom and Teams both can) can quietly turn it back up.</div>
+
+<h2>Option 2: Use each call app's own mute shortcut</h2>
+<div class="table-wrap"><table>
+  <tr><th>App</th><th>Mute / unmute shortcut on Mac</th></tr>
+  <tr><td>Zoom</td><td><kbd>⇧⌘A</kbd> (hold <kbd>Space</kbd> to talk while muted, if enabled in Zoom settings)</td></tr>
+  <tr><td>Microsoft Teams</td><td><kbd>⇧⌘M</kbd></td></tr>
+  <tr><td>Google Meet</td><td><kbd>⌘D</kbd></td></tr>
+  <tr><td>Slack huddles</td><td><kbd>⇧⌘Space</kbd></td></tr>
+  <tr><td>Discord</td><td>No default; set one under Settings → Keybinds</td></tr>
+</table></div>
+<p>These only work while that app's window is active, and they only mute that app. A browser tab, a second call app or a recorder can still hear you.</p>
+
+<h2>Option 3: One shortcut that mutes every app</h2>
+<p>To mute the microphone itself, so every app gets silence from the same key, you need a small utility. MicShield does this with <kbd>⇧⌘M</kbd> (you can change it), shows a clear muted/live indicator in the menu bar, and keeps the mic muted if another app tries to turn it back on.</p>
+
+<h2>Quick answers</h2>
+<h3>Does the Mac's mute key mute the microphone?</h3>
+<p>No. <kbd>F10</kbd> mutes speakers and headphones only.</p>
+<h3>Is setting input volume to 0 the same as muting?</h3>
+<p>Almost. Most built-in and USB microphones go silent at 0, but a few devices keep a little signal, and apps that auto-adjust mic level can raise it again.</p>
+
+    
+<section class="cta">
+  <h2>The one-shortcut fix: MicShield (free)</h2>
+  <p>MicShield is a small menu bar app that mutes the microphone itself, so every app hears silence, with one shortcut (<kbd>⇧⌘M</kbd>). Its free <strong>Mute Lock</strong> mutes the mic again if Zoom, Teams or any other app unmutes it.</p>
+  <a class="btn" href="../../">Download MicShield free</a>
+  <small>macOS 14+, Apple silicon and Intel. Notarized by Apple. No recording, no analytics. Optional Pro: $9.99 once.</small>
+</section>
+<p class="disclosure">Disclosure: this guide is written by the developer of MicShield. The built-in methods above work without it.</p>
+
+  </article>
+  <section class="related">
+    <h2>Related guides</h2>
+    <ul><li><a href="../zoom-keeps-unmuting-me-mac/">Zoom or Teams keeps unmuting you on your Mac? Here&#x27;s why, and how to stop it</a></li><li><a href="../mute-mic-all-apps-mac/">How to mute your Mac&#x27;s microphone for every app at once</a></li></ul>
+  </section>
+</main>
+<footer>Updated December 2026 · <a href="../../">MicShield</a> · <a href="../../press/">Press kit</a></footer>
+</body>
+</html>

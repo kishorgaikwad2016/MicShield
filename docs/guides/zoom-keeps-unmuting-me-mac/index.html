@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zoom or Teams Keeps Unmuting You on Mac? Why, and How to Stop It</title>
+  <meta name="description" content="If your mic seems to turn itself back on in Zoom, Teams or Meet on a Mac, it&#x27;s usually auto mic volume, a headset button, or a second app. Here&#x27;s how to find the cause and fix it." />
+  <link rel="canonical" href="https://kishorgaikwad2016.github.io/MicShield/guides/zoom-keeps-unmuting-me-mac/" />
+  <link rel="icon" type="image/png" href="../../icon.png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://kishorgaikwad2016.github.io/MicShield/guides/zoom-keeps-unmuting-me-mac/" />
+  <meta property="og:title" content="Zoom or Teams Keeps Unmuting You on Mac? Why, and How to Stop It" />
+  <meta property="og:description" content="If your mic seems to turn itself back on in Zoom, Teams or Meet on a Mac, it&#x27;s usually auto mic volume, a headset button, or a second app. Here&#x27;s how to find the cause and fix it." />
+  <meta property="og:image" content="https://kishorgaikwad2016.github.io/MicShield/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Zoom or Teams keeps unmuting you on your Mac? Here's why, and how to stop it", "description": "If your mic seems to turn itself back on in Zoom, Teams or Meet on a Mac, it's usually auto mic volume, a headset button, or a second app. Here's how to find the cause and fix it.", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "author": {"@type": "Person", "name": "Kishor Gaikwad"}, "publisher": {"@type": "Organization", "name": "MicShield"}, "image": "https://kishorgaikwad2016.github.io/MicShield/og-image.jpg", "mainEntityOfPage": "https://kishorgaikwad2016.github.io/MicShield/guides/zoom-keeps-unmuting-me-mac/"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does Zoom keep unmuting me on my Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Usually because Zoom's 'Automatically adjust microphone volume' raises a mic level you turned down, the space-bar push-to-talk option, or a headset mute button. Turn those off, or mute the microphone at the system level."}}, {"@type": "Question", "name": "Does muting in Zoom stop other apps hearing me?", "acceptedAnswer": {"@type": "Answer", "text": "No. Zoom's mute only affects Zoom. Other apps and browser tabs using the microphone can still hear you."}}]}]</script>
+  <style>
+:root { --bg:#07080c; --card:#12141c; --border:rgba(255,255,255,0.1); --text:#f8fafc; --muted:#94a3b8; --red:#ef4444; --green:#22c55e; --link:#93c5fd; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.7; -webkit-font-smoothing:antialiased; }
+main { max-width:760px; margin:0 auto; padding:40px 16px 80px; }
+a { color:var(--link); }
+nav.crumbs { font-size:0.88rem; color:var(--muted); margin-bottom:28px; }
+nav.crumbs a { color:var(--muted); }
+h1 { font-size:clamp(1.8rem,4.5vw,2.5rem); line-height:1.2; letter-spacing:-0.02em; margin-bottom:14px; }
+p.lead { color:var(--muted); font-size:1.12rem; margin-bottom:28px; }
+h2 { font-size:1.35rem; margin:38px 0 12px; letter-spacing:-0.01em; }
+h3 { font-size:1.08rem; margin:22px 0 8px; }
+p, li { color:#dbe3ee; }
+p + p { margin-top:12px; }
+ol, ul { padding-left:22px; margin:10px 0; }
+li { margin:6px 0; }
+code, kbd { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:0.9em; background:rgba(255,255,255,0.08); border:1px solid var(--border); border-radius:6px; padding:1px 6px; overflow-wrap:anywhere; }
+pre { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px 14px; overflow-x:auto; margin:12px 0; }
+pre code { background:none; border:0; padding:0; }
+.note { background:var(--card); border:1px solid var(--border); border-left:3px solid var(--link); border-radius:10px; padding:14px 16px; margin:18px 0; }
+.table-wrap { overflow-x:auto; margin:14px 0; }
+table { width:100%; border-collapse:collapse; font-size:0.95rem; }
+th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--border); vertical-align:top; }
+th { color:var(--muted); font-weight:600; }
+.cta { margin:40px 0 0; background:linear-gradient(135deg,rgba(239,68,68,0.14),rgba(249,115,22,0.1)); border:1px solid rgba(239,68,68,0.35); border-radius:16px; padding:22px; }
+.cta h2 { margin-top:0; }
+.cta .btn { display:inline-block; margin-top:14px; background:var(--red); color:#fff; text-decoration:none; font-weight:700; padding:11px 18px; border-radius:10px; }
+.cta small { display:block; margin-top:10px; color:var(--muted); }
+.disclosure { font-size:0.85rem; color:var(--muted); margin-top:8px; }
+.related { margin-top:40px; }
+footer { max-width:760px; margin:0 auto; padding:24px 16px 48px; color:var(--muted); font-size:0.85rem; border-top:1px solid var(--border); }
+</style>
+</head>
+<body>
+<main>
+  <nav class="crumbs"><a href="../../">MicShield</a> › <a href="../">Guides</a></nav>
+  <article>
+    <h1>Zoom or Teams keeps unmuting you on your Mac? Here&#x27;s why, and how to stop it</h1>
+    <p class="lead">Your mic isn&#x27;t haunted. When a Mac microphone &quot;unmutes itself&quot; during calls, it&#x27;s almost always one of four things. Here&#x27;s how to tell which, and fix it.</p>
+    
+<h2>1. The call app is turning your mic volume back up</h2>
+<p>Zoom and Teams can adjust your microphone level automatically. If you muted by turning the input volume down, they can raise it again.</p>
+<ul>
+  <li><strong>Zoom:</strong> Settings → Audio → turn off <em>Automatically adjust microphone volume</em>.</li>
+  <li><strong>Microsoft Teams:</strong> Settings → Devices → turn off <em>Automatically adjust mic sensitivity</em> (wording varies by version).</li>
+</ul>
+
+<h2>2. A headset or AirPods button</h2>
+<p>Some headsets and AirPods have a button or stem press that toggles mute, and a brush against it unmutes you. Check your headset's settings (for AirPods: System Settings → your AirPods) and consider disabling the press action during calls.</p>
+
+<h2>3. Push-to-talk or the space bar</h2>
+<p>Zoom's <em>Press and hold Space key to temporarily unmute yourself</em> unmutes you while the space bar is held, which can happen if you type in the Zoom window. Turn it off under Zoom Settings → Audio if you don't use it.</p>
+
+<h2>4. You were never muted in the other app</h2>
+<p>Muting in Zoom only mutes Zoom. If Teams, Slack, a browser tab or a recorder also has your microphone open, it still hears you. On a Mac, an <strong>orange dot</strong> in the menu bar means some app is using the mic; open Control Center to see which.</p>
+
+<h2>How to stop it for good</h2>
+<p>The reliable fix is to mute the microphone device itself rather than inside each app, and to have something put the mute back if anything changes it:</p>
+<ol>
+  <li>Turn off the auto-volume settings above.</li>
+  <li>Mute at the system level with one shortcut (see <a href="../mute-microphone-shortcut-mac/">how to add a mic mute shortcut</a>).</li>
+  <li>Use a tool that watches for unmutes. MicShield's free <strong>Mute Lock</strong> re-mutes the mic within milliseconds if Zoom, Teams, a headset button or any other app unmutes it, and tells you which mic it kept muted.</li>
+</ol>
+
+    
+<section class="cta">
+  <h2>The one-shortcut fix: MicShield (free)</h2>
+  <p>MicShield is a small menu bar app that mutes the microphone itself, so every app hears silence, with one shortcut (<kbd>⇧⌘M</kbd>). Its free <strong>Mute Lock</strong> mutes the mic again if Zoom, Teams or any other app unmutes it.</p>
+  <a class="btn" href="../../">Download MicShield free</a>
+  <small>macOS 14+, Apple silicon and Intel. Notarized by Apple. No recording, no analytics. Optional Pro: $9.99 once.</small>
+</section>
+<p class="disclosure">Disclosure: this guide is written by the developer of MicShield. The built-in methods above work without it.</p>
+
+  </article>
+  <section class="related">
+    <h2>Related guides</h2>
+    <ul><li><a href="../mute-microphone-shortcut-mac/">How to mute your microphone on a Mac with a keyboard shortcut</a></li><li><a href="../mute-mic-all-apps-mac/">How to mute your Mac&#x27;s microphone for every app at once</a></li></ul>
+  </section>
+</main>
+<footer>Updated December 2026 · <a href="../../">MicShield</a> · <a href="../../press/">Press kit</a></footer>
+</body>
+</html>
